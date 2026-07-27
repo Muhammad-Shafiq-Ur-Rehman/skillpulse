@@ -66,26 +66,45 @@ Add environment variables (Gemini API key).
 Deploy with one click.
 
 
-### 📸 Screenshots
+## 📸 Screenshots
 
-## 1. Main Application Overview
+### 1. Main Application Overview
 
-# 1️⃣ Profile & Skills Dashboard
-<img width="100%" alt="SkillPulse Profile and Skills Dashboard" src="https://github.com/user-attachments/assets/af6a61ea-0e65-459b-83d8-1cdd77da518b" />
+#### 1️⃣ Profile & Skills Dashboard
+![Profile & Skills Dashboard](https://github.com/user-attachments/assets/af6a61ea-0e65-459b-83d8-1cdd77da518b)
 
-# 2️⃣ Learning Hub & AI Roadmaps
-<img width="100%" alt="SkillPulse Learning Hub and AI Roadmaps" src="https://github.com/user-attachments/assets/e958f809-92a8-4755-9e36-03c0d87f4b04" />
+#### 2️⃣ Learning Hub & AI Roadmaps
+![Learning Hub & AI Roadmaps](https://github.com/user-attachments/assets/e958f809-92a8-4755-9e36-03c0d87f4b04)
 
-# 3️⃣ Progress & Skill Analytics
-<img width="100%" alt="SkillPulse Progress and Skill Analytics" src="https://github.com/user-attachments/assets/1f3fa0a8-0694-469b-8560-9df3783da2a1" />
+#### 3️⃣ Progress & Skill Analytics
+![Progress & Skill Analytics](https://github.com/user-attachments/assets/1f3fa0a8-0694-469b-8560-9df3783da2a1)
 
 ---
 
-## 2. Feature Details
-<img width="100%" alt="SkillPulse Feature Detail 1" src="https://github.com/user-attachments/assets/89a52378-62e1-493a-af2d-d40b9450ca33" />
-<img width="100%" alt="SkillPulse Feature Detail 2" src="https://github.com/user-attachments/assets/770d4ee7-73b5-40b9-bd69-19d0db4c9a72" />
-<img width="100%" alt="SkillPulse Feature Detail 3" src="https://github.com/user-attachments/assets/333e2f01-bb8f-4832-b2e4-e52fd0ee65ae" />
-<img width="100%" alt="SkillPulse Feature Detail 4" src="https://github.com/user-attachments/assets/c518962f-3456-4d68-8c33-45ca17d7e855" />
+### 2. Feature Details
+
+<table>
+  <tr>
+    <td width="50%">
+      <h4 align="center">Academic Course Manager</h4>
+      <img src="https://github.com/user-attachments/assets/89a52378-62e1-493a-af2d-d40b9450ca33" width="100%" alt="Course Manager" />
+    </td>
+    <td width="50%">
+      <h4 align="center">Skill Competency Radar</h4>
+      <img src="https://github.com/user-attachments/assets/770d4ee7-73b5-40b9-bd69-19d0db4c9a72" width="100%" alt="Skill Radar" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h4 align="center">AI Skill Gap Diagnostics</h4>
+      <img src="https://github.com/user-attachments/assets/333e2f01-bb8f-4832-b2e4-e52fd0ee65ae" width="100%" alt="Skill Gap" />
+    </td>
+    <td width="50%">
+      <h4 align="center">Active Module & Micro-Lesson</h4>
+      <img src="https://github.com/user-attachments/assets/c518962f-3456-4d68-8c33-45ca17d7e855" width="100%" alt="Active Module" />
+    </td>
+  </tr>
+</table>
 
 Radar Plot
 
