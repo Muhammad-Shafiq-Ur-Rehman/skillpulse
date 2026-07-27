@@ -57,6 +57,8 @@ npm run dev
 🌐 Deployment Instructions
 Deploy easily on Vercel:
 
+###USE YOUR OWN API KEY
+
 Fork the repo.
 
 Connect to Vercel.
