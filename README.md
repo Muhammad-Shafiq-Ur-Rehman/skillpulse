@@ -37,37 +37,6 @@ SkillPulse AI unifies academic tracking with skill diagnostics, generating perso
 * **Database:** SQLite (local persistence)
 * **Deployment:** Vercel
 
----
-
-## 📥 Installation Guide
-
-```bash
-# Clone the repository
-git clone [https://github.com/Muhammad-Shafiq-Ur-Rehman/skillpulse.git](https://github.com/Muhammad-Shafiq-Ur-Rehman/skillpulse.git)
-
-# Navigate into the project
-cd skillpulse
-
-# Install dependencies
-npm install
-
-# Run locally
-npm run dev
-
-🌐 Deployment Instructions
-Deploy easily on Vercel:
-
-#NOTE! USE YOUR OWN API KEY
-
-Fork the repo.
-
-Connect to Vercel.
-
-Add environment variables (Gemini API key).
-
-Deploy with one click.
-
-
 ## 📸 Screenshots
 
 ### 1. Main Application Overview
@@ -107,6 +76,36 @@ Deploy with one click.
     </td>
   </tr>
 </table>
+
+---
+
+## 📥 Installation Guide
+
+```bash
+# Clone the repository
+git clone [https://github.com/Muhammad-Shafiq-Ur-Rehman/skillpulse.git](https://github.com/Muhammad-Shafiq-Ur-Rehman/skillpulse.git)
+
+# Navigate into the project
+cd skillpulse
+
+# Install dependencies
+npm install
+
+# Run locally
+npm run dev
+
+🌐 Deployment Instructions
+Deploy easily on Vercel:
+
+#NOTE! USE YOUR OWN API KEY
+
+Fork the repo.
+
+Connect to Vercel.
+
+Add environment variables (Gemini API key).
+
+Deploy with one click.
 
 Radar Plot
 
