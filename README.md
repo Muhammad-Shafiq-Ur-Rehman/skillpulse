@@ -71,13 +71,13 @@ Deploy with one click.
 ### 1. Main Application Overview
 
 #### 1️⃣ Profile & Skills Dashboard
-![Profile Skills](public/screenshots/1-Profile-Skills.png)
+![Profile Skills](public/Screenshots/1-Profile-Skills.png)
 
 #### 2️⃣ Learning Hub & AI Roadmaps
-![Learning Hub](public/screenshots/2-Learning-Hub.png)
+![Learning Hub](public/Screenshots/2-Learning-Hub.png)
 
 #### 3️⃣ Progress & Skill Analytics
-![Progress Tracker](public/screenshots/3-Progress-Tracker.png)
+![Progress Tracker](public/Screenshots/3-Progress-Tracker.png)
 
 ---
 
@@ -87,21 +87,21 @@ Deploy with one click.
   <tr>
     <td width="50%">
       <h4 align="center">Academic Course Manager</h4>
-      <img src="public/screenshots/Coursemanager.png" width="100%" alt="Course Manager" />
+      <img src="public/Screenshots/Coursemanager.png" width="100%" alt="Course Manager" />
     </td>
     <td width="50%">
       <h4 align="center">Skill Competency Radar</h4>
-      <img src="public/screenshots/Skill-Radar.png" width="100%" alt="Skill Radar" />
+      <img src="public/Screenshots/Skill-Radar.png" width="100%" alt="Skill Radar" />
     </td>
   </tr>
   <tr>
     <td width="50%">
       <h4 align="center">AI Skill Gap Diagnostics</h4>
-      <img src="public/screenshots/Skill-Gap.png" width="100%" alt="Skill Gap" />
+      <img src="public/Screenshots/Skill-Gap.png" width="100%" alt="Skill Gap" />
     </td>
     <td width="50%">
       <h4 align="center">Active Module & Micro-Lesson</h4>
-      <img src="public/screenshots/Active-Module.png" width="100%" alt="Active Module" />
+      <img src="public/Screenshots/Active-Module.png" width="100%" alt="Active Module" />
     </td>
   </tr>
 </table>
